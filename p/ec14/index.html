@@ -3,32 +3,40 @@
 <title>O Come, All Ye Faithful · Dr. Maria Pisarenko plays it</title>
 <meta name="description" content="Watch concert pianist Dr. Maria Pisarenko play O Come, All Ye Faithful from the book Easy Christmas Piano for Adults — 15 Favorite Christmas Carols with Their Stories and Paintings.">
 <link rel="canonical" href="https://mariapisarenko.com/p/ec14/">
-<style>body{margin:0;font:17px/1.55 Georgia,'Times New Roman',serif;background:#FCFAF4;color:#1d2136}
+<style>body{margin:0;font:20px/1.6 Georgia,'Times New Roman',serif;background:#FCFAF4;color:#1d2136}
+.box{margin:26px 0;padding:22px 20px;background:#fff;border:1px solid #d9b55a;border-radius:6px}
+.box h2{font-size:24px;line-height:1.25;margin:0 0 8px}
+.box p{margin:0 0 12px}
+.box form{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.box input[type=email]{flex:1 1 240px;min-width:0;padding:14px;font:20px Georgia,serif;border:1px solid #8c8f9c;border-radius:4px}
+.box button{padding:14px 20px;background:#8c1d2a;color:#fff;border:0;border-radius:4px;font:600 16px/1 Montserrat,Arial,sans-serif;letter-spacing:.08em;cursor:pointer}
+.ok{display:none;color:#1b6b34;font-weight:600;margin-top:10px}
+.coming{font-style:italic;margin:14px 0 0}
 .wrap{max-width:720px;margin:0 auto;padding:28px 18px 60px}
-.eyebrow{font:600 11px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#9a7a2b}
+.eyebrow{font:600 13px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#9a7a2b}
 h1{font-weight:600;font-size:34px;line-height:1.1;margin:6px 0 4px}
 .sub{font-style:italic;color:#4a5162;margin:0 0 18px}
 .video{position:relative;padding-top:56.25%;background:#1d2136;border:1px solid #d9b55a;border-radius:6px;overflow:hidden}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .soon{position:absolute;inset:0;display:grid;place-items:center;color:#f3e7c8;text-align:center;padding:24px;font-size:18px}
 .soon b{display:block;font-size:22px;margin-bottom:6px}
-.btn{display:inline-block;margin:18px 8px 0 0;padding:12px 18px;background:#8c1d2a;color:#fff;text-decoration:none;border-radius:4px;font:600 13px/1 Montserrat,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.btn{display:inline-block;margin:18px 8px 0 0;padding:14px 20px;background:#8c1d2a;color:#fff;text-decoration:none;border-radius:4px;font:600 15px/1 Montserrat,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .btn.o{background:transparent;color:#8c1d2a;border:1px solid #8c1d2a}
 .rule{height:1px;background:linear-gradient(90deg,#d9b55a,transparent);margin:26px 0 18px}
-.small{font-size:14px;color:#4a5162}
+.small{font-size:18px;color:#4a5162}
 a{color:#8c1d2a}
 </style></head><body><div class="wrap">
 <div class="eyebrow">The Concert Pianist Series · Book 1 · EC14</div>
 <h1>O Come, All Ye Faithful</h1>
 <p class="sub">from <i>Easy Christmas Piano for Adults — 15 Favorite Christmas Carols with Their Stories and Paintings</i> — arranged &amp; performed by Dr. Maria Pisarenko</p>
-<div class="video" id="v"><div class="soon"><div><b>The video for this carol is being recorded.</b>Come back in a few days — or subscribe on YouTube to be told when it is up.</div></div></div>
-<a class="btn" href="https://www.amazon.com/dp/B0HTW91GNG?tag=musicalgalaxi-20" rel="sponsored nofollow">Get the book on Amazon</a>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SGkeMZfOor0?rel=0" title="O Come, All Ye Faithful — score video" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="coming">Dr. Maria Pisarenko's own recording is coming soon.</p>
+<div class="box"><h2>Get the free bonus</h2><p>Printable practice tips for every carol + new free arrangements by email.</p><form id="kf" method="post" action="https://app.kit.com/forms/9663491/subscriptions" target="kit_sink"><input type="email" name="email_address" placeholder="Your email" required aria-label="Your email"><button type="submit">Send me the bonus</button></form><p class="ok" id="kok">Thank you. Check your inbox.</p></div>
+<iframe name="kit_sink" style="display:none" aria-hidden="true" title=""></iframe>
+<a class="btn" href="https://www.amazon.com/dp/B0HTW91GNG">Get the book on Amazon</a>
 <a class="btn" href="https://www.youtube.com/@ONLINEPIANOUNIVERSITY?sub_confirmation=1">Subscribe on YouTube</a>
-<p style="font-size:12px;opacity:.7">As an Amazon Associate I earn from qualifying purchases.</p>
 <a class="btn o" href="/books/">All books &amp; videos</a>
 <div class="rule"></div>
 <p class="small">Scan the code on any page of the book to watch that carol. The arrangement in the book is the one you hear: played by the author at a tempo you can follow. Questions or a wrong note spotted? <a href="mailto:masha@mariapisarenko.com">Write to me</a>.</p>
 </div>
-<script>
-fetch('/books/videos.json').then(r=>r.json()).then(d=>{const id=d['ec14'];if(id){document.getElementById('v').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';}}).catch(()=>{});
-</script></body></html>
+<script>document.getElementById('kf').addEventListener('submit',function(){setTimeout(function(){document.getElementById('kok').style.display='block';document.getElementById('kf').reset();},600);});</script></body></html>
